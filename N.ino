@@ -4,8 +4,8 @@
 // =====================================
 // WIFI SETTINGS
 // =====================================
-//const char* WIFI_SSID  = "Skylink Wifi  Yadhronics_2.4G";
-//const char* WIFI_PASS  = "Yadh#2902";
+//const char* WIFI_SSID  = "VIVO5G";
+//const char* WIFI_PASS  = "12345678";
 
 
 const char* WIFI_SSID  = "RVSMCT";
