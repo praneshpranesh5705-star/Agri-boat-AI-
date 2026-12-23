@@ -4,15 +4,15 @@
 // =====================================
 // WIFI SETTINGS
 // =====================================
-//const char* WIFI_SSID  = "VIVO5G";
+//const char* WIFI_SSID  = "AGRIBOT";
 //const char* WIFI_PASS  = "12345678";
 
 
-const char* WIFI_SSID  = "RVSMCT";
-const char* WIFI_PASS  = "";
+const char* WIFI_SSID  = "AGRIBOT";
+const char* WIFI_PASS  = "12345678";
 // Fallback access point
-const char* AP_SSID = "YADHRONICS-ROBOT";
-const char* AP_PASS = "ChangeThis123";
+const char* AP_SSID = "AGRIBOT";
+const char* AP_PASS = "12345678";
 
 // =====================================
 // LEFT L298N PINS
